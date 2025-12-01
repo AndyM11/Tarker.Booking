@@ -1,0 +1,11 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "SQLConnectionStrings": "Server=localhost\\localhost;Database=Booking;Trusted_Connection=True;TrustServerCertificate=True;Encrypt=False;",
+  "SendGridEmailKey": "Key From SendGrid"
+}

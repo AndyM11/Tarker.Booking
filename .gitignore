@@ -1,0 +1,63 @@
+# Build
+**/bin/
+**/obj/
+*.log
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# NuGet
+*.nupkg
+packages/
+
+# Rider
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database / Local data
+*.mdf
+*.ldf
+*.db
+*.sqlite
+
+# Secrets / local settings
+appsettings.Development.json
+appsettings.Local.json
+appsettings.json
+secrets.json
+*.secret.json
+
+# Package logs
+npm-debug.log
+yarn-error.log
+
+# dotnet user-secrets
+secrets/
+
+# Publish output
+publish/
+**/publish/
+
+# OneDrive / backup temp (optional)
+~$*
+
+# Optional: lock files / artifacts
+*.pdb
+*.cache
